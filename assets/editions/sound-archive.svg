@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" fill="none">
+  <ellipse cx="514" cy="405" rx="310" ry="302" fill="#d4cec1" opacity=".55" />
+  <circle cx="500" cy="370" r="300" fill="#24231f" />
+  <circle cx="500" cy="370" r="294" stroke="#bdb8ae" stroke-opacity=".72" stroke-width="2" />
+  <circle cx="500" cy="370" r="280" stroke="#85837c" stroke-opacity=".56" stroke-width="2" />
+  <circle cx="500" cy="370" r="267" stroke="#a8a49c" stroke-opacity=".34" stroke-width="2" />
+  <circle cx="500" cy="370" r="250" stroke="#85837c" stroke-opacity=".58" stroke-width="2" />
+  <circle cx="500" cy="370" r="235" stroke="#a8a49c" stroke-opacity=".3" stroke-width="2" />
+  <circle cx="500" cy="370" r="218" stroke="#85837c" stroke-opacity=".6" stroke-width="2" />
+  <circle cx="500" cy="370" r="202" stroke="#a8a49c" stroke-opacity=".34" stroke-width="2" />
+  <circle cx="500" cy="370" r="184" stroke="#85837c" stroke-opacity=".58" stroke-width="2" />
+  <circle cx="500" cy="370" r="167" stroke="#a8a49c" stroke-opacity=".32" stroke-width="2" />
+  <circle cx="500" cy="370" r="150" stroke="#85837c" stroke-opacity=".6" stroke-width="2" />
+  <circle cx="500" cy="370" r="132" stroke="#a8a49c" stroke-opacity=".34" stroke-width="2" />
+  <circle cx="500" cy="370" r="115" stroke="#85837c" stroke-opacity=".58" stroke-width="2" />
+  <circle cx="500" cy="370" r="97" stroke="#a8a49c" stroke-opacity=".32" stroke-width="2" />
+  <circle cx="500" cy="370" r="79" fill="#d8d1c1" />
+  <circle cx="500" cy="370" r="68" stroke="#24231f" stroke-opacity=".35" />
+  <circle cx="500" cy="370" r="10" fill="#24231f" />
+  <path d="M500 291a79 79 0 0 1 76 58" stroke="#aa4432" stroke-width="5" />
+</svg>
