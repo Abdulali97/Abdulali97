@@ -1,33 +1,27 @@
-<p>
-<a href="https://abdulali.dev/?design=engineering-notebook">
+<a href="https://abdulali.dev/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-    <img src="./assets/header-light.svg" width="100%" alt="Abdulali Ibrahim — Software Engineer. Open my site in the Engineering Notebook edition.">
+    <source media="(min-width: 1012px)" srcset="./assets/header-wide.svg">
+    <img src="./assets/header-narrow.svg" width="100%" alt="Abdulali Ibrahim. I get curious, I build things, and I write down what I learn. Beside the words, a chart of everything by size and duration, from the Planck scale to the observable universe, with a flash of light climbing its white line.">
   </picture>
 </a>
-</p>
 
-I’m a software engineer in Baghdad. I build web apps and backend services with **Go** and **TypeScript**. Lately I’ve been experimenting with developer tools and local language models.
+**[abdulali.dev](https://abdulali.dev/)** · [Writing](https://abdulali.dev/blog/) · [Lab](https://abdulali.dev/lab/) · [Projects](https://abdulali.dev/projects/) · [Chart](https://abdulali.dev/chart/)
 
-<p>
-  <a href="https://abdulali.dev/?design=engineering-notebook">abdulali.dev</a> &nbsp;·&nbsp;
-  <a href="https://abdulali.dev/blog/?design=engineering-notebook">Journal</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/abdulali-dev/">LinkedIn</a>
-</p>
+<a href="https://abdulali.dev/newest/">
+  <picture>
+    <source media="(min-width: 1012px)" srcset="https://abdulali.dev/newest/card.png">
+    <img src="https://abdulali.dev/newest/card-narrow.png" width="100%" alt="The newest piece of writing on abdulali.dev.">
+  </picture>
+</a>
 
-### `01` &nbsp; [Voltstead](https://github.com/Abdulali97/power-monitor)
+### [Voltstead](https://github.com/Abdulali97/power-monitor)
 
-An Android app that monitors a UPS over USB, logs power cuts and hosts a private web dashboard. [Screenshots](https://github.com/Abdulali97/power-monitor/blob/main/docs/tour.md)
+An open-source UPS monitor for Android with a built-in web dashboard. It reads the UPS over USB, logs power readings and outages, and serves a live dashboard from the phone itself, with no cloud service and no account. [Screenshots](https://github.com/Abdulali97/power-monitor/blob/main/docs/tour.md)
 
-### `02` &nbsp; [One site, six designs](https://abdulali.dev/designs/)
+`Kotlin` `Jetpack Compose` `React` `TypeScript` `SQLite` `USB HID`
 
-Pick a cover to try a layout, or [read how I built all six with Angular and A2UI](https://abdulali.dev/blog/one-site-many-interfaces/).
+### [Lab](https://abdulali.dev/lab/)
 
-<p align="center">
-  <a href="https://abdulali.dev/?design=swiss-editorial"><img src="./assets/editions/swiss-editorial.webp" width="15%" alt="Open abdulali.dev in the Swiss Editorial edition" title="Swiss Editorial"></a>
-  <a href="https://abdulali.dev/?design=engineering-notebook"><img src="./assets/editions/engineering-notebook.webp" width="15%" alt="Open abdulali.dev in the Engineering Notebook edition" title="Engineering Notebook"></a>
-  <a href="https://abdulali.dev/?design=modernist"><img src="./assets/editions/modernist.webp" width="15%" alt="Open abdulali.dev in the Modernist edition" title="The Modernist"></a>
-  <a href="https://abdulali.dev/?design=engineering-studio"><img src="./assets/editions/engineering-studio.webp" width="15%" alt="Open abdulali.dev in the Engineering Studio edition" title="Engineering Studio"></a>
-  <a href="https://abdulali.dev/?design=digital-atelier"><img src="./assets/editions/digital-atelier.webp" width="15%" alt="Open abdulali.dev in the Digital Atelier edition" title="Digital Atelier"></a>
-  <a href="https://abdulali.dev/?design=sound-archive"><img src="./assets/editions/sound-archive.svg" width="15%" alt="Open abdulali.dev in the Sound Archive edition" title="Sound Archive"></a>
-</p>
+Nine experiments that run in the page, from an electron passing a wall to the expansion of the universe. Each one runs on a small numerical kernel written in freestanding C++20 and compiled to WebAssembly: 203 kB for all nine.
+
+<sub>[contact@abdulali.dev](mailto:contact@abdulali.dev) · [LinkedIn](https://www.linkedin.com/in/abdulali-dev/) · [X](https://x.com/abdulali_dev)</sub>
